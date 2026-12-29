@@ -12,6 +12,17 @@ If `brand/about_me/` is empty, run the `about-me` skill before any strategy, scr
 - Never invent numbers or facts. Say what's missing.
 - New rules the creator locks go into the matching `brand/` file with the date.
 
+## கோர்வை rule (every script and voice-over, every channel, every length)
+- Structure is fixed: point → the viewer's doubt → the answer → the next doubt → back to the opening point. The ending answers the opening.
+- Wording is free: natural everyday Tamil that suits the content, with no fixed or repeated catchphrases.
+- Every line answers the line before it or sets up the next one.
+- Anything new (word, person, place, number) gets its what and why immediately.
+- After each point, think of the viewer's next doubt and answer the strongest one, from verified facts only.
+- Explain hard points through one familiar daily-life thing, then return to the main point.
+- Vary the links; don't put a question before every line.
+- If the creator supplies the text, keep their words and add only the missing links, marked `[C]`.
+- 45–60 s Short: one main question + 2–3 doubts + return. If it runs long, cut a whole doubt, never the links.
+
 ## Which skill
 | Task | Skill |
 |---|---|
