@@ -26,10 +26,11 @@ If `brand/about_me/` is empty, run the `about-me` skill before any strategy, scr
 | Write or fix a script | `script` |
 | Study a batch of reels or videos | `study` |
 | Why did this one video work | `video-breakdown` |
+| Thumbnail, Long or Shorts | follow `brand/thumbnail_rule.md`: show the design menu and ask first, generate only what the creator picks |
 
 ## Folders
 ```
-brand/        about_me/, hook_rubric.md, outro.txt, ideas_doc.md (filled by the skills)
+brand/        about_me/, hook_rubric.md, thumbnail_rule.md, outro.txt, ideas_doc.md (filled by the skills)
 research/     downloads, frames, thumbnails/, notes (stays on your computer)
 tools/        yt.py, reel_fetch.py, thumbs.py, script_check.py
 ```
